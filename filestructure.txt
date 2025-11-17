@@ -1,0 +1,27 @@
+|-- .expo
+    |-- devices.json
+    |-- packager-info.json
+    |-- README.md
+    |-- settings.json
+|-- .gitignore
+|-- App.js
+|-- app.json
+|-- assets
+    |-- adaptive-icon.png
+    |-- favicon.png
+    |-- icon.png
+    |-- icons8-dice-five-50.png
+    |-- icons8-dice-four-50.png
+    |-- icons8-dice-one-50.png
+    |-- icons8-dice-six-50.png
+    |-- icons8-dice-three-50.png
+    |-- icons8-dice-two-50.png
+    |-- splash-icon.png
+|-- components
+    |-- DiceRoller.tsx
+    |-- TicTacToe.jsx
+|-- declarations.d.ts
+|-- index.js
+|-- package-lock.json
+|-- package.json
+|-- tsconfig.json
